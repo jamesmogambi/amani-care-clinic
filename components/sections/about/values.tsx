@@ -52,43 +52,55 @@ const values = [
 export default function ValuesSection() {
   return (
     <div className="values-section">
-      <div className="container">
-        <motion.div
-          className="row"
-          initial={fadeUp.initial}
-          whileInView={fadeUp.whileInView}
-          viewport={fadeUp.viewport}
-          transition={fadeUp.transition}
-        >
-          <div className="col-lg-12 text-center">
-            <motion.h3>Our Core Values</motion.h3>
-            <motion.p className="section-description">
-              These principles guide everything we do in our commitment to exceptional healthcare
-            </motion.p>
-          </div>
-        </motion.div>
+      <div className="row">
+        <div className="col-lg-12 text-center">
+          <motion.h3
+            initial={fadeUp.initial}
+            whileInView={fadeUp.whileInView}
+            viewport={fadeUp.viewport}
+            transition={fadeUp.transition}
+          >
+            Our Core Values
+          </motion.h3>
+          <motion.p
+            className="section-description"
+            initial={fadeUp.initial}
+            whileInView={fadeUp.whileInView}
+            viewport={fadeUp.viewport}
+            transition={{ ...fadeUp.transition, delay: 0.1 }}
+          >
+            These principles guide everything we do in our commitment to exceptional healthcare
+          </motion.p>
+        </div>
+      </div>
 
-        <motion.div className="row" whileInView={staggerParent.whileInView} viewport={staggerParent.viewport} transition={staggerParent.transition}>
-          {values.map((value, idx) => (
+      <motion.div
+        className="row"
+        whileInView={staggerParent.whileInView}
+        viewport={staggerParent.viewport}
+        transition={staggerParent.transition}
+      >
+        {values.map((value) => (
+          <div
+            key={value.title}
+            className="col-lg-3 col-md-6"
+          >
             <motion.div
-              key={value.title}
-              className="col-lg-3 col-md-6"
+              className="value-item"
               initial={staggerChild.initial}
               whileInView={staggerChild.whileInView}
               viewport={staggerChild.viewport}
               transition={{ ...staggerChild.transition, delay: value.delay }}
             >
-              <div className="value-item">
-                <div className="value-icon">
-                  <i className={value.icon}></i>
-                </div>
-                <motion.h4>{value.title}</motion.h4>
-                <motion.p>{value.text}</motion.p>
+              <div className="value-icon">
+                <i className={value.icon}></i>
               </div>
+              <motion.h4>{value.title}</motion.h4>
+              <motion.p>{value.text}</motion.p>
             </motion.div>
-          ))}
-        </motion.div>
-      </div>
+          </div>
+        ))}
+      </motion.div>
     </div>
   );
 }

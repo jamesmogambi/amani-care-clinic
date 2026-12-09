@@ -189,7 +189,7 @@ export default function HeroSection() {
                   <div className="card-content">
                     <h6>Next Available</h6>
                     <p>Today 2:30 PM</p>
-                    <small>Dr. Sarah Johnson</small>
+                    <small>Dr. Sarah Atieno</small>
                   </div>
                 </div>
                 <div className="floating-card rating-card">

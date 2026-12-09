@@ -9,9 +9,13 @@ export default function AboutPage() {
   return (
     <main className="main">
       <AboutPageTitle />
-      <AboutContent />
-      <ValuesSection />
-      <CertificationsSection />
+      <section id="about" className="about section">
+        <div className="container">
+          <AboutContent />
+          <ValuesSection />
+          <CertificationsSection />
+        </div>
+      </section>
     </main>
   );
 }

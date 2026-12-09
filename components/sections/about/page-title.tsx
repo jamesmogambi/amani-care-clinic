@@ -33,9 +33,11 @@ export default function AboutPageTitle() {
                 viewport={fadeUp.viewport}
                 transition={{ ...fadeUp.transition, delay: 0.1 }}
               >
-                Odio et unde deleniti. Deserunt numquam exercitationem. Officiis quo odio sint
-                voluptas consequatur ut a odio voluptatem. Sit dolorum debitis veritatis natus
-                dolores. Quasi ratione sint. Sit quaerat ipsum dolorem.
+                Compassionate, expert care using cutting-edge medical technology.
+                <br />
+                Personalized treatment plans from board-certified specialists tailored to your unique needs.
+                <br />
+                The highest standards of healthcare for you and your family.
               </motion.p>
             </div>
           </div>

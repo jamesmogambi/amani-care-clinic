@@ -27,38 +27,45 @@ const certifications = [
 export default function CertificationsSection() {
   return (
     <div className="certifications-section">
-      <div className="container">
-        <motion.div
-          className="row"
-          initial={fadeUp.initial}
-          whileInView={fadeUp.whileInView}
-          viewport={fadeUp.viewport}
-          transition={fadeUp.transition}
-        >
-          <div className="col-lg-12 text-center">
-            <motion.h3>Accreditations &amp; Certifications</motion.h3>
-            <motion.p className="section-description">
-              Recognized by leading healthcare organizations for our commitment to quality care
-            </motion.p>
-          </div>
-        </motion.div>
+      <div className="row">
+        <div className="col-lg-12 text-center">
+          <motion.h3
+            initial={fadeUp.initial}
+            whileInView={fadeUp.whileInView}
+            viewport={fadeUp.viewport}
+            transition={fadeUp.transition}
+          >
+            Accreditations &amp; Certifications
+          </motion.h3>
+          <motion.p
+            className="section-description"
+            initial={fadeUp.initial}
+            whileInView={fadeUp.whileInView}
+            viewport={fadeUp.viewport}
+            transition={{ ...fadeUp.transition, delay: 0.1 }}
+          >
+            Recognized by leading healthcare organizations for our commitment to quality care
+          </motion.p>
+        </div>
+      </div>
 
-        <motion.div className="row justify-content-center">
-          {certifications.map((cert) => (
+      <div className="row justify-content-center">
+        {certifications.map((cert) => (
+          <div
+            key={cert.alt}
+            className="col-lg-2 col-md-3 col-sm-4 col-6"
+          >
             <motion.div
-              key={cert.alt}
-              className="col-lg-2 col-md-3 col-sm-4 col-6"
+              className="certification-item"
               initial={zoomIn.initial}
               whileInView={zoomIn.whileInView}
               viewport={zoomIn.viewport}
               transition={{ ...zoomIn.transition, delay: cert.delay }}
             >
-              <div className="certification-item">
-                <img src={cert.src} className="img-fluid" alt={cert.alt} />
-              </div>
+              <img src={cert.src} className="img-fluid" alt={cert.alt} />
             </motion.div>
-          ))}
-        </motion.div>
+          </div>
+        ))}
       </div>
     </div>
   );
