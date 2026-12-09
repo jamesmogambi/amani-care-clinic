@@ -217,7 +217,7 @@ export default function ServicesSection() {
               >
                 <motion.div className="specialty-image">
                   <img
-                    src="/assets/img/health/maternal-2.webp"
+                    src="/assets/img/health/maternal-2.jpg"
                     alt="Maternal Care"
                     className="img-fluid"
                     loading="lazy"
@@ -241,7 +241,7 @@ export default function ServicesSection() {
               >
                 <motion.div className="specialty-image">
                   <img
-                    src="/assets/img/health/vaccination-3.webp"
+                    src="/assets/img/health/vaccination-3.jpg"
                     alt="Vaccination"
                     className="img-fluid"
                     loading="lazy"
@@ -263,7 +263,7 @@ export default function ServicesSection() {
               >
                 <motion.div className="specialty-image">
                   <img
-                    src="/assets/img/health/emergency-1.webp"
+                    src="/assets/img/health/emergency-1.jpg"
                     alt="Emergency Care"
                     className="img-fluid"
                     loading="lazy"
