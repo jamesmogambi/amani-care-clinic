@@ -34,7 +34,11 @@ export default function ExpertCareSection() {
           transition={{ ...fadeRight.transition, delay: 0.9 }}
         >
           <div className="expert-image">
-            <img src="/assets/img/health/neurology-4.webp" alt="Neurological Expert" className="img-fluid" />
+            <img
+              src="/assets/img/health/neurology-4.webp"
+              alt="Neurological Expert"
+              className="img-fluid"
+            />
           </div>
         </motion.div>
 
@@ -48,26 +52,35 @@ export default function ExpertCareSection() {
           <motion.div className="expert-content">
             <motion.h3>Leading Neurological Expertise</motion.h3>
             <motion.p className="lead">
-              Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus. Sed porttitor
-              lectus nibh donec rutrum congue leo eget malesuada.
+              Board-certified neurologists with years of experience in treating
+              complex neurological conditions using the latest diagnostic
+              technology and evidence-based treatments.
             </motion.p>
 
             <motion.div className="expertise-list">
               <motion.div className="expertise-item">
                 <i className="bi bi-check2"></i>
-                <motion.span>Board-certified neurologists and neurosurgeons</motion.span>
+                <motion.span>
+                  Board-certified neurologists and neurosurgeons
+                </motion.span>
               </motion.div>
               <motion.div className="expertise-item">
                 <i className="bi bi-check2"></i>
-                <motion.span>State-of-the-art diagnostic equipment and facilities</motion.span>
+                <motion.span>
+                  State-of-the-art diagnostic equipment and facilities
+                </motion.span>
               </motion.div>
               <motion.div className="expertise-item">
                 <i className="bi bi-check2"></i>
-                <motion.span>Comprehensive care from diagnosis to rehabilitation</motion.span>
+                <motion.span>
+                  Comprehensive care from diagnosis to rehabilitation
+                </motion.span>
               </motion.div>
               <motion.div className="expertise-item">
                 <i className="bi bi-check2"></i>
-                <motion.span>Personalized treatment plans for every patient</motion.span>
+                <motion.span>
+                  Personalized treatment plans for every patient
+                </motion.span>
               </motion.div>
             </motion.div>
 
@@ -75,15 +88,23 @@ export default function ExpertCareSection() {
               <motion.div className="contact-item">
                 <i className="bi bi-telephone"></i>
                 <div>
-                  <motion.span className="contact-label">Emergency Neurology</motion.span>
-                  <motion.span className="contact-value">+1 (555) 234-5678</motion.span>
+                  <motion.span className="contact-label">
+                    Emergency Neurology
+                  </motion.span>
+                  <motion.span className="contact-value">
+                    +254 701 694 004
+                  </motion.span>
                 </div>
               </motion.div>
               <motion.div className="contact-item">
                 <i className="bi bi-calendar-check"></i>
                 <div>
-                  <motion.span className="contact-label">Appointments</motion.span>
-                  <motion.span className="contact-value">Mon - Fri, 8:00 AM - 6:00 PM</motion.span>
+                  <motion.span className="contact-label">
+                    Appointments
+                  </motion.span>
+                  <motion.span className="contact-value">
+                    Mon - Fri, 8:00 AM - 6:00 PM
+                  </motion.span>
                 </div>
               </motion.div>
             </motion.div>

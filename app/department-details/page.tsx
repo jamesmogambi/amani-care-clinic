@@ -9,9 +9,13 @@ export default function DepartmentDetailsPage() {
   return (
     <main className="main">
       <DepartmentDetailsPageTitle />
-      <DepartmentHero />
-      <ServicesOverview />
-      <ExpertCareSection />
+      <section className="department-details">
+        <div className="container">
+          <DepartmentHero />
+          <ServicesOverview />
+          <ExpertCareSection />
+        </div>
+      </section>
     </main>
   );
 }
