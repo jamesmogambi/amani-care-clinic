@@ -70,16 +70,20 @@ export default function AboutSection() {
             transition={{ ...fadeRight.transition, delay: 0.2 }}
           >
             <motion.div className="about-content">
-              <motion.h2 className="section-heading">Compassionate Care, Advanced Medicine</motion.h2>
+              <motion.h2 className="section-heading">
+                Compassionate Care, Advanced Medicine
+              </motion.h2>
               <motion.p className="lead-text">
-                For over two decades, we've been dedicated to providing exceptional healthcare that combines
-                cutting-edge medical technology with the personal touch our patients deserve.
+                For over two decades, we've been dedicated to providing
+                exceptional healthcare that combines cutting-edge medical
+                technology with the personal touch our patients deserve.
               </motion.p>
               <motion.p>
-                Our multidisciplinary team of specialists works collaboratively to ensure every patient receives
-                comprehensive care tailored to their unique needs. From preventive services to complex procedures, we
-                maintain the highest standards of medical excellence while fostering an environment of trust and
-                healing.
+                Our multidisciplinary team of specialists works collaboratively
+                to ensure every patient receives comprehensive care tailored to
+                their unique needs. From preventive services to complex
+                procedures, we maintain the highest standards of medical
+                excellence while fostering an environment of trust and healing.
               </motion.p>
               <motion.div
                 className="stats-grid"
@@ -94,7 +98,14 @@ export default function AboutSection() {
                   viewport={staggerChild.viewport}
                   transition={staggerChild.transition}
                 >
-                  <div className="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="15000" data-purecounter-duration="1">0</div>
+                  <div
+                    className="stat-number purecounter"
+                    data-purecounter-start="0"
+                    data-purecounter-end="15000"
+                    data-purecounter-duration="1"
+                  >
+                    0
+                  </div>
                   <div className="stat-label">Patients Served</div>
                 </motion.div>
                 <motion.div
@@ -104,7 +115,14 @@ export default function AboutSection() {
                   viewport={staggerChild.viewport}
                   transition={{ ...staggerChild.transition, delay: 0.12 }}
                 >
-                  <div className="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="25" data-purecounter-duration="1">0</div>
+                  <div
+                    className="stat-number purecounter"
+                    data-purecounter-start="0"
+                    data-purecounter-end="25"
+                    data-purecounter-duration="1"
+                  >
+                    0
+                  </div>
                   <div className="stat-label">Years of Excellence</div>
                 </motion.div>
                 <motion.div
@@ -114,7 +132,14 @@ export default function AboutSection() {
                   viewport={staggerChild.viewport}
                   transition={{ ...staggerChild.transition, delay: 0.24 }}
                 >
-                  <div className="stat-number purecounter" data-purecounter-start="0" data-purecounter-end="50" data-purecounter-duration="1">0</div>
+                  <div
+                    className="stat-number purecounter"
+                    data-purecounter-start="0"
+                    data-purecounter-end="50"
+                    data-purecounter-duration="1"
+                  >
+                    0
+                  </div>
                   <div className="stat-label">Medical Specialists</div>
                 </motion.div>
               </motion.div>
@@ -134,7 +159,11 @@ export default function AboutSection() {
           >
             <motion.div className="about-visual">
               <div className="main-image">
-                <img src="/assets/img/health/facilities-9.webp" alt="Modern medical facility" className="img-fluid" />
+                <img
+                  src="/assets/img/health/facilities-9.jpg"
+                  alt="Modern medical facility"
+                  className="img-fluid"
+                />
               </div>
               <motion.div
                 className="floating-card"
