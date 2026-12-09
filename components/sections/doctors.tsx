@@ -157,7 +157,7 @@ export default function DoctorsSection() {
                 </a>
               </div>
             </motion.div>
-          )}
+          ))}
         </motion.div>
 
         <motion.div
