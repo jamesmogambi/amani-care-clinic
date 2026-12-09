@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
+import { Counter } from "@/components/sections/counter";
 
 const fadeRight = {
   initial: { opacity: 0, x: -24 },

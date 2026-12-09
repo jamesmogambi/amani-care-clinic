@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "motion/react";
+import { Counter } from "@/components/sections/counter";
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
@@ -92,43 +93,19 @@ export default function HeroSection() {
               >
                 <div className="stat-item">
                   <h3>
-                    <span
-                      data-purecounter-start="0"
-                      data-purecounter-end="15"
-                      data-purecounter-duration="2"
-                      className="purecounter"
-                    >
-                      0
-                    </span>
-                    +
+                    <Counter end={15} duration={2} suffix="+" />
                   </h3>
                   <p>Years Experience</p>
                 </div>
                 <div className="stat-item">
                   <h3>
-                    <span
-                      data-purecounter-start="0"
-                      data-purecounter-end="5000"
-                      data-purecounter-duration="2"
-                      className="purecounter"
-                    >
-                      0
-                    </span>
-                    +
+                    <Counter end={5000} duration={2} suffix="+" />
                   </h3>
                   <p>Patients Treated</p>
                 </div>
                 <div className="stat-item">
                   <h3>
-                    <span
-                      data-purecounter-start="0"
-                      data-purecounter-end="50"
-                      data-purecounter-duration="2"
-                      className="purecounter"
-                    >
-                      0
-                    </span>
-                    +
+                    <Counter end={50} duration={2} suffix="+" />
                   </h3>
                   <p>Medical Experts</p>
                 </div>
