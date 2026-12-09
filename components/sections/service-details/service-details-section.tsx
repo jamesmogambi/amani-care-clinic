@@ -33,7 +33,6 @@ export default function ServiceDetailsSection() {
       transition={fadeUp.transition}
     >
       <div className="container">
-
         {/* Service Header (centered full width) */}
         <motion.div
           className="row"
@@ -49,8 +48,8 @@ export default function ServiceDetailsSection() {
               </div>
               <motion.h2>Comprehensive Neurological Care Services</motion.h2>
               <motion.p className="lead">
-                Expert diagnosis and treatment for complex neurological conditions using state-of-the-art
-                technology
+                Expert diagnosis and treatment for complex neurological
+                conditions using state-of-the-art technology
               </motion.p>
             </div>
           </motion.div>
@@ -73,8 +72,9 @@ export default function ServiceDetailsSection() {
                 <div className="content">
                   <motion.h4>Neurological Assessment</motion.h4>
                   <motion.p>
-                    Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium
-                    doloremque laudantium totam rem aperiam.
+                    Comprehensive evaluation of brain, spinal cord, and nervous
+                    system function using advanced diagnostic tools to identify
+                    neurological conditions early.
                   </motion.p>
                 </div>
               </motion.div>
@@ -86,8 +86,9 @@ export default function ServiceDetailsSection() {
                 <div className="content">
                   <motion.h4>Brain Imaging &amp; Diagnosis</motion.h4>
                   <motion.p>
-                    At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis
-                    praesentium voluptatum deleniti.
+                    State-of-the-art MRI, CT scans, and EEG testing to
+                    accurately diagnose neurological conditions and guide
+                    personalized treatment planning.
                   </motion.p>
                 </div>
               </motion.div>
@@ -99,8 +100,9 @@ export default function ServiceDetailsSection() {
                 <div className="content">
                   <motion.h4>Treatment Planning</motion.h4>
                   <motion.p>
-                    Excepteur sint occaecat cupidatat non proident sunt in culpa qui officia deserunt
-                    mollit anim laborum.
+                    Individualized treatment plans combining medication
+                    management, therapy referrals, and lifestyle recommendations
+                    for long-term neurological health.
                   </motion.p>
                 </div>
               </motion.div>
@@ -116,7 +118,7 @@ export default function ServiceDetailsSection() {
           >
             <div className="service-visual">
               <img
-                src="/assets/img/health/neurology-2.webp"
+                src="/assets/img/health/oncologist.jpg"
                 alt="Neurology Services"
                 className="img-fluid"
                 loading="lazy"
@@ -145,9 +147,12 @@ export default function ServiceDetailsSection() {
                 <motion.div className="col-lg-6">
                   <motion.h3>Why Choose Our Neurology Department</motion.h3>
                   <motion.p>
-                    Lorem ipsum dolor sit amet consectetur adipiscing elit sed do eiusmod tempor
-                    incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam quis
-                    nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                    Our neurology department provides expert care for disorders
+                    affecting the brain, spinal cord, and peripheral nervous
+                    system. From initial diagnosis through ongoing management,
+                    our board-certified specialists deliver personalized,
+                    evidence-based treatment using the latest medical
+                    technology.
                   </motion.p>
 
                   <div className="features-grid">
@@ -204,9 +209,13 @@ export default function ServiceDetailsSection() {
                 <i className="bi bi-calendar-check"></i>
                 <motion.h4>Schedule Consultation</motion.h4>
               </div>
-              <motion.p>Book your neurological evaluation with our expert team</motion.p>
+              <motion.p>
+                Book your neurological evaluation with our expert team
+              </motion.p>
               <div className="card-footer">
-                <a href="#!" className="btn-action">Book Now</a>
+                <a href="#!" className="btn-action">
+                  Book Now
+                </a>
                 <span className="availability">Next available: Tomorrow</span>
               </div>
             </motion.div>
@@ -224,10 +233,14 @@ export default function ServiceDetailsSection() {
                 <i className="bi bi-telephone"></i>
                 <motion.h4>Emergency Consultation</motion.h4>
               </div>
-              <motion.p>24/7 neurological emergency support and rapid response</motion.p>
+              <motion.p>
+                24/7 neurological emergency support and rapid response
+              </motion.p>
               <div className="card-footer">
-                <a href="tel:+15551234567" className="btn-action">Call Now</a>
-                <span className="availability">+1 (555) 123-4567</span>
+                <a href="tel:+15551234567" className="btn-action">
+                  Call Now
+                </a>
+                <span className="availability">+254 701 694 004</span>
               </div>
             </motion.div>
           </motion.div>
@@ -244,15 +257,18 @@ export default function ServiceDetailsSection() {
                 <i className="bi bi-file-text"></i>
                 <motion.h4>Get Second Opinion</motion.h4>
               </div>
-              <motion.p>Expert review of existing diagnoses and treatment plans</motion.p>
+              <motion.p>
+                Expert review of existing diagnoses and treatment plans
+              </motion.p>
               <div className="card-footer">
-                <a href="#!" className="btn-action">Request Review</a>
+                <a href="#!" className="btn-action">
+                  Request Review
+                </a>
                 <span className="availability">Response within 48h</span>
               </div>
             </motion.div>
           </motion.div>
         </motion.div>
-
       </div>
     </motion.section>
   );
