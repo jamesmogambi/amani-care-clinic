@@ -99,7 +99,7 @@ export default function AboutSection() {
                   viewport={staggerChild.viewport}
                   transition={staggerChild.transition}
                 >
-                  <Counter end={15000} duration={1} suffix="+" className="stat-number" />
+                  <Counter end={15000} duration={1} suffix="" className="stat-number" />
                   <div className="stat-label">Patients Served</div>
                 </motion.div>
                 <motion.div
@@ -109,7 +109,7 @@ export default function AboutSection() {
                   viewport={staggerChild.viewport}
                   transition={{ ...staggerChild.transition, delay: 0.12 }}
                 >
-                  <Counter end={25} duration={1} suffix="+" className="stat-number" />
+                  <Counter end={25} duration={1} suffix="" className="stat-number" />
                   <div className="stat-label">Years of Excellence</div>
                 </motion.div>
                 <motion.div
@@ -119,7 +119,7 @@ export default function AboutSection() {
                   viewport={staggerChild.viewport}
                   transition={{ ...staggerChild.transition, delay: 0.24 }}
                 >
-                  <Counter end={50} duration={1} suffix="+" className="stat-number" />
+                  <Counter end={50} duration={1} suffix="" className="stat-number" />
                   <div className="stat-label">Medical Specialists</div>
                 </motion.div>
               </motion.div>
