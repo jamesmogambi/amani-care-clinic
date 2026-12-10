@@ -4,6 +4,7 @@ import { useParams } from "next/navigation";
 import { doctors } from "@/data/doctors";
 import { motion } from "motion/react";
 import Link from "next/link";
+import { Suspense } from "react";
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
@@ -28,7 +29,7 @@ const stars = (count: number) => {
   );
 };
 
-export default function DoctorDetailPage() {
+function DoctorDetailContent() {
   const params = useParams();
   const doctorId = params.id as string;
   const doctor = doctors.find((d) => d.id === doctorId);
@@ -163,5 +164,13 @@ export default function DoctorDetailPage() {
         </motion.div>
       </div>
     </section>
+  );
+}
+
+export default function DoctorDetailPage() {
+  return (
+    <Suspense fallback={<div className="doctor-detail-section section"><div className="container"><div className="text-center py-5">Loading...</div></div></div>}>
+      <DoctorDetailContent />
+    </Suspense>
   );
 }
