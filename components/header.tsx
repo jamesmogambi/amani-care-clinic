@@ -77,6 +77,9 @@ export default function Header() {
                     <Link href="/appointment">Appointment</Link>
                   </li> */}
                   <li>
+                    <Link href="/appointment">Appointment</Link>
+                  </li>
+                  <li>
                     <Link href="/testimonials">Testimonials</Link>
                   </li>
                   <li>
