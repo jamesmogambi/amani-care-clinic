@@ -205,7 +205,7 @@ export const departmentCards: DepartmentCard[] = [
     id: "cardiology",
     name: "Cardiology",
     icon: "bi bi-heart-pulse",
-    image: "/assets/img/health/cardiology-3.webp",
+    image: "/assets/img/health/cardiology-2.jpg",
     description:
       "Comprehensive heart care with advanced diagnostic tools and expert cardiologists dedicated to your cardiovascular health.",
   },
@@ -213,7 +213,7 @@ export const departmentCards: DepartmentCard[] = [
     id: "neurology",
     name: "Neurology",
     icon: "bi bi-cpu",
-    image: "/assets/img/health/neurology-2.webp",
+    image: "/assets/img/health/neurology-6.jpg",
     description:
       "Advanced treatment for neurological disorders with cutting-edge technology and specialized neurological care teams.",
   },
@@ -229,7 +229,7 @@ export const departmentCards: DepartmentCard[] = [
     id: "pediatrics",
     name: "Pediatrics",
     icon: "bi bi-person-heart",
-    image: "/assets/img/health/pediatrics-3.webp",
+    image: "/assets/img/health/pediatric-8.jpg",
     description:
       "Specialized medical care for infants, children, and adolescents with compassionate pediatric specialists.",
   },
@@ -237,7 +237,7 @@ export const departmentCards: DepartmentCard[] = [
     id: "dermatology",
     name: "Dermatology",
     icon: "bi bi-droplet",
-    image: "/assets/img/health/dermatology-4.webp",
+    image: "/assets/img/health/dermartology-2.jpg",
     description:
       "Complete skin care services from medical dermatology to cosmetic procedures for healthy, beautiful skin.",
   },
@@ -245,7 +245,7 @@ export const departmentCards: DepartmentCard[] = [
     id: "oncology",
     name: "Oncology",
     icon: "bi bi-ribbon",
-    image: "/assets/img/health/oncology-2.webp",
+    image: "/assets/img/health/oncology-8.jpg",
     description:
       "Comprehensive cancer care with multidisciplinary approach and latest treatment options for all cancer types.",
   },
