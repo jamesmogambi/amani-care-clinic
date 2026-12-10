@@ -151,10 +151,10 @@ export default function DoctorsSection() {
                 <span className="review-count">({doctor.reviewCount} reviews)</span>
               </div>
               <div className="action-buttons">
-                <a href="#!" className="btn-secondary">View Details</a>
-                <a href="/appointment" className="btn-primary">
+                <Link href={`/doctors/${doctor.id}`} className="btn-secondary">View Details</Link>
+                <Link href="/appointment" className="btn-primary">
                   {doctor.status === "available" ? "Book Now" : "Schedule"}
-                </a>
+                </Link>
               </div>
             </motion.div>
           ))}
