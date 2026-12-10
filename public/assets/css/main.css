@@ -4673,6 +4673,491 @@ section,
 }
 
 /*--------------------------------------------------------------
+# Doctor Detail Section
+--------------------------------------------------------------*/
+.doctor-detail-section {
+  padding: 80px 0;
+}
+
+.doctor-detail-image {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px color-mix(in srgb, var(--default-color), transparent 85%);
+  height: 100%;
+  min-height: 400px;
+}
+
+.doctor-detail-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.doctor-detail-image:hover img {
+  transform: scale(1.02);
+}
+
+.doctor-detail-image .status-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  backdrop-filter: blur(10px);
+  border: 1px solid;
+  z-index: 10;
+}
+
+.doctor-detail-image .status-badge.available {
+  background: color-mix(in srgb, var(--surface-color), transparent 10%);
+  color: #059669;
+  border-color: color-mix(in srgb, #059669, transparent 50%);
+}
+
+.doctor-detail-image .status-badge.busy {
+  background: color-mix(in srgb, var(--surface-color), transparent 10%);
+  color: #f59e0b;
+  border-color: color-mix(in srgb, #f59e0b, transparent 50%);
+}
+
+.doctor-detail-image .status-badge.offline {
+  background: color-mix(in srgb, var(--surface-color), transparent 10%);
+  color: #6b7280;
+  border-color: color-mix(in srgb, #6b7280, transparent 50%);
+}
+
+.doctor-detail-content {
+  padding: 20px 0;
+}
+
+.doctor-header .specialty-badge {
+  display: inline-block;
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+
+.doctor-header h1 {
+  font-size: 2.5rem;
+  font-weight: 300;
+  line-height: 1.2;
+  color: var(--heading-color);
+  margin-bottom: 1.5rem;
+}
+
+.doctor-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.doctor-meta .meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+  color: color-mix(in srgb, var(--default-color), transparent 20%);
+}
+
+.doctor-meta .meta-item i {
+  color: var(--accent-color);
+  font-size: 1.125rem;
+}
+
+.rating-section {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.rating-section .stars {
+  display: flex;
+  gap: 2px;
+}
+
+.rating-section .stars i {
+  color: #fbbf24;
+  font-size: 1.125rem;
+}
+
+.rating-section .rating-score {
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--heading-color);
+}
+
+.rating-section .review-count {
+  color: color-mix(in srgb, var(--default-color), transparent 40%);
+  font-size: 0.95rem;
+}
+
+.doctor-info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.info-card {
+  display: flex;
+  gap: 1rem;
+  padding: 1.5rem;
+  background: var(--surface-color);
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  transition: all 0.3s ease;
+}
+
+.info-card:hover {
+  border-color: color-mix(in srgb, var(--accent-color), transparent 70%);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.info-card i {
+  width: 48px;
+  height: 48px;
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.info-card h4 {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--heading-color);
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-card p {
+  font-size: 1rem;
+  color: var(--default-color);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.action-buttons .btn-primary,
+.action-buttons .btn-secondary {
+  padding: 14px 28px;
+  border-radius: 12px;
+  font-weight: 500;
+  font-size: 1rem;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.3s ease;
+  border: 1px solid;
+}
+
+.action-buttons .btn-primary {
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  border-color: var(--accent-color);
+}
+
+.action-buttons .btn-primary:hover {
+  background: color-mix(in srgb, var(--accent-color), black 10%);
+  border-color: color-mix(in srgb, var(--accent-color), black 10%);
+  color: var(--contrast-color);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px color-mix(in srgb, var(--accent-color), transparent 70%);
+}
+
+.action-buttons .btn-secondary {
+  background: transparent;
+  color: var(--default-color);
+  border-color: color-mix(in srgb, var(--default-color), transparent 80%);
+}
+
+.action-buttons .btn-secondary:hover {
+  background: color-mix(in srgb, var(--default-color), transparent 95%);
+  color: var(--default-color);
+  border-color: color-mix(in srgb, var(--default-color), transparent 70%);
+  transform: translateY(-2px);
+}
+
+/*--------------------------------------------------------------
+# Doctor Expertise Section
+--------------------------------------------------------------*/
+.doctor-expertise-section {
+  padding: 80px 0;
+  background-color: var(--surface-color);
+}
+
+.doctor-expertise-section .expertise-content {
+  padding-right: 2rem;
+}
+
+.doctor-expertise-section .section-subtitle {
+  display: inline-block;
+  background: color-mix(in srgb, var(--accent-color), transparent 90%);
+  color: var(--accent-color);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+
+.doctor-expertise-section .section-heading {
+  font-size: 2.5rem;
+  font-weight: 300;
+  line-height: 1.2;
+  color: var(--heading-color);
+  margin-bottom: 1.5rem;
+}
+
+.doctor-expertise-section .lead-text {
+  font-size: 1.125rem;
+  line-height: 1.8;
+  color: color-mix(in srgb, var(--default-color), transparent 20%);
+  margin-bottom: 2rem;
+}
+
+.expertise-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.expertise-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  color: var(--default-color);
+}
+
+.expertise-item i {
+  color: var(--accent-color);
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.expertise-visual {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.qualification-card,
+.availability-card {
+  background: var(--background-color);
+  border-radius: 16px;
+  border: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.qualification-card:hover,
+.availability-card:hover {
+  border-color: color-mix(in srgb, var(--accent-color), transparent 70%);
+  box-shadow: 0 10px 30px color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.qualification-card .card-header,
+.availability-card .card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  background: color-mix(in srgb, var(--accent-color), transparent 95%);
+  border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+}
+
+.qualification-card .card-header i,
+.availability-card .card-header i {
+  width: 40px;
+  height: 40px;
+  background: var(--accent-color);
+  color: var(--contrast-color);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.125rem;
+}
+
+.qualification-card .card-header h4,
+.availability-card .card-header h4 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--heading-color);
+  margin: 0;
+}
+
+.qualification-card .card-body,
+.availability-card .card-body {
+  padding: 1.5rem;
+}
+
+.qualification-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--default-color);
+  margin-bottom: 1.5rem;
+}
+
+.license-info {
+  padding-top: 1rem;
+  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+}
+
+.license-label {
+  font-size: 0.875rem;
+  color: color-mix(in srgb, var(--default-color), transparent 40%);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.25rem;
+}
+
+.license-number {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--heading-color);
+  font-family: var(--heading-font);
+}
+
+.availability-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.availability-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.875rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+}
+
+.availability-list li:last-child {
+  border-bottom: none;
+}
+
+.day-name {
+  font-size: 1rem;
+  color: var(--default-color);
+  font-weight: 500;
+}
+
+.day-status {
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: 20px;
+}
+
+.day-status.available {
+  background: color-mix(in srgb, #059669, transparent 90%);
+  color: #059669;
+}
+
+@media (max-width: 991px) {
+  .doctor-detail-image {
+    min-height: 350px;
+    margin-bottom: 2rem;
+  }
+
+  .doctor-header h1 {
+    font-size: 2rem;
+  }
+
+  .doctor-info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doctor-expertise-section .expertise-content {
+    padding-right: 0;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+
+  .doctor-meta {
+    justify-content: center;
+  }
+
+  .action-buttons {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .doctor-detail-section {
+    padding: 60px 0;
+  }
+
+  .doctor-header h1 {
+    font-size: 1.75rem;
+  }
+
+  .doctor-meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .doctor-info-grid {
+    gap: 1rem;
+  }
+
+  .info-card {
+    padding: 1.25rem;
+  }
+
+  .doctor-expertise-section {
+    padding: 60px 0;
+  }
+
+  .doctor-expertise-section .section-heading {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .action-buttons .btn-primary,
+  .action-buttons .btn-secondary {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/*--------------------------------------------------------------
 # Appointmnet Section
 --------------------------------------------------------------*/
 .appointmnet .booking-wrapper {
