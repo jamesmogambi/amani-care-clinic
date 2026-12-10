@@ -208,10 +208,10 @@ function DoctorDetailContent() {
               <div className="expertise-content">
                 <span className="section-subtitle">About</span>
                 <h2 className="section-heading">Professional Expertise</h2>
-                <p className="lead-text">
-                  Dr. {doctor.name.split(" ").slice(1).join(" ")} is a board-certified {doctor.specialty.toLowerCase()} specialist with {doctor.experience} years of clinical experience. 
-                  They specialize in {doctor.subSpecialty.toLowerCase()} and are affiliated with {doctor.hospital}.
-                </p>
+                  <p className="lead-text">
+                    Dr. {doctor.name.split(" ").slice(1).join(" ")} is a board-certified {doctor.specialty.toLowerCase()} specialist with {doctor.experience} years of clinical experience. 
+                    They specialize in {doctor.subSpecialty?.toLowerCase() || doctor.specialty.toLowerCase()} and are affiliated with {doctor.hospital}.
+                  </p>
                 <div className="expertise-list">
                   <div className="expertise-item">
                     <i className="bi bi-check-circle-fill"></i>
