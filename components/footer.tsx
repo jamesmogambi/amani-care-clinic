@@ -12,21 +12,21 @@ export default function Footer() {
                   <img src="/assets/img/logos/logo.svg" alt="Clinic" className="logo-img" width="237" height="88" />
                 </Link>
                 <p className="brand-description">
-                  Crafting exceptional digital experiences through thoughtful design and innovative solutions that
-                  elevate your brand presence.
+                  Amani Care is a leading healthcare provider committed to delivering exceptional medical services
+                  with compassion and excellence. Your health is our priority.
                 </p>
                 <div className="contact-info mt-5">
                   <div className="contact-item">
                     <i className="bi bi-geo-alt"></i>
-                    <span>123 Creative Boulevard, Design District, NY 10012</span>
+                    <span>123 Medical Center Drive, Nairobi, Kenya</span>
                   </div>
                   <div className="contact-item">
                     <i className="bi bi-telephone"></i>
-                    <span>+1 (555) 987-6543</span>
+                    <span>+254 701 694 004</span>
                   </div>
                   <div className="contact-item">
                     <i className="bi bi-envelope"></i>
-                    <span>hello@designstudio.com</span>
+                    <span>info@amanicare.co.ke</span>
                   </div>
                 </div>
               </div>
@@ -36,49 +36,49 @@ export default function Footer() {
                 <div className="row">
                   <div className="col-6 col-lg-3">
                     <div className="nav-column">
-                      <h6>Studio</h6>
+                      <h6>About Us</h6>
                       <nav className="footer-nav">
-                        <a href="#!">Our Story</a>
-                        <a href="#!">Design Process</a>
-                        <a href="#!">Portfolio</a>
-                        <a href="#!">Case Studies</a>
-                        <a href="#!">Awards</a>
+                        <Link href="/about">Our Story</Link>
+                        <Link href="/about">Mission & Values</Link>
+                        <Link href="/about">Leadership Team</Link>
+                        <Link href="/about">Accreditations</Link>
+                        <Link href="/about">Careers</Link>
                       </nav>
                     </div>
                   </div>
                   <div className="col-6 col-lg-3">
                     <div className="nav-column">
-                      <h6>Services</h6>
+                      <h6>Our Services</h6>
                       <nav className="footer-nav">
-                        <a href="#!">Brand Identity</a>
-                        <a href="#!">Web Design</a>
-                        <a href="#!">Mobile Apps</a>
-                        <a href="#!">Digital Strategy</a>
-                        <a href="#!">Consultation</a>
+                        <Link href="/departments">Departments</Link>
+                        <Link href="/services">Medical Services</Link>
+                        <Link href="/doctors">Find a Doctor</Link>
+                        <Link href="/appointment">Book Appointment</Link>
+                        <Link href="/services">Emergency Care</Link>
                       </nav>
                     </div>
                   </div>
                   <div className="col-6 col-lg-3">
                     <div className="nav-column">
-                      <h6>Resources</h6>
+                      <h6>Patient Resources</h6>
                       <nav className="footer-nav">
-                        <a href="#!">Design Blog</a>
-                        <a href="#!">Style Guide</a>
-                        <a href="#!">Free Assets</a>
-                        <a href="#!">Tutorials</a>
-                        <a href="#!">Inspiration</a>
+                        <Link href="/contact">Contact Us</Link>
+                        <Link href="/faq">FAQs</Link>
+                        <Link href="/services">Insurance Partners</Link>
+                        <Link href="/services">Patient Portal</Link>
+                        <Link href="/terms">Patient Rights</Link>
                       </nav>
                     </div>
                   </div>
                   <div className="col-6 col-lg-3">
                     <div className="nav-column">
-                      <h6>Connect</h6>
+                      <h6>Quick Links</h6>
                       <nav className="footer-nav">
-                        <a href="#!">Start Project</a>
-                        <a href="#!">Schedule Call</a>
-                        <a href="#!">Join Newsletter</a>
-                        <a href="#!">Follow Updates</a>
-                        <a href="#!">Partnership</a>
+                        <Link href="/">Home</Link>
+                        <Link href="/departments">Departments</Link>
+                        <Link href="/doctors">Doctors</Link>
+                        <Link href="/appointment">Appointments</Link>
+                        <Link href="/contact">Contact</Link>
                       </nav>
                     </div>
                   </div>
@@ -94,14 +94,14 @@ export default function Footer() {
               <div className="row align-items-center">
                 <div className="col-lg-6">
                   <div className="copyright">
-                    <p>© <span className="sitename">Clinic</span>. All rights reserved.</p>
+                    <p>© <span className="sitename">Amani Care</span>. All rights reserved.</p>
                   </div>
                 </div>
                 <div className="col-lg-6">
                   <div className="legal-links">
-                    <a href="#!">Privacy Policy</a>
-                    <a href="#!">Terms of Service</a>
-                    <a href="#!">Cookie Policy</a>
+                    <Link href="/privacy">Privacy Policy</Link>
+                    <Link href="/terms">Terms of Service</Link>
+                    <Link href="/terms">Cookie Policy</Link>
                     <div className="credits">
                       Designed by{" "}
                       <a href="https://bootstrapmade.com/">BootstrapMade</a>. Distributed by{" "}
