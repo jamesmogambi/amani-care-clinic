@@ -29,12 +29,12 @@ const stars = (count: number) => {
   const half = count % 1 >= 0.5;
   return (
     <>
-      {Array.from({ length: full }, () => (
-        <i key="full" className="bi bi-star-fill"></i>
+      {Array.from({ length: full }, (_, i) => (
+        <i key={`full-${i}`} className="bi bi-star-fill"></i>
       ))}
-      {half && <i className="bi bi-star-half"></i>}
-      {Array.from({ length: 5 - full - (half ? 1 : 0) }, () => (
-        <i key="empty" className="bi bi-star"></i>
+      {half && <i key="half" className="bi bi-star-half"></i>}
+      {Array.from({ length: 5 - full - (half ? 1 : 0) }, (_, i) => (
+        <i key={`empty-${i}`} className="bi bi-star"></i>
       ))}
     </>
   );
