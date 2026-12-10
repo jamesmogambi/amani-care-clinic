@@ -36,7 +36,7 @@ export const doctors: Doctor[] = [
     email: "w.kamau@nairobihospital.co.ke",
     rating: 4.9,
     reviewCount: 127,
-    image: "/assets/img/health/staff-2.webp",
+    image: "/assets/img/health/wanjiku.jpg",
     status: "available",
     languages: ["English", "Swahili", "Kikuyu"],
     consultationFee: 5000,
@@ -57,7 +57,7 @@ export const doctors: Doctor[] = [
     email: "b.otieno@knh.or.ke",
     rating: 4.8,
     reviewCount: 89,
-    image: "/assets/img/health/staff-6.webp",
+    image: "/assets/img/health/benedicta.jpg",
     status: "busy",
     languages: ["English", "Swahili", "Luo"],
     consultationFee: 4500,
@@ -78,7 +78,7 @@ export const doctors: Doctor[] = [
     email: "f.nyambura@gertrudes.co.ke",
     rating: 5.0,
     reviewCount: 203,
-    image: "/assets/img/health/staff-4.webp",
+    image: "/assets/img/health/nyambura.jpg",
     status: "available",
     languages: ["English", "Swahili"],
     consultationFee: 4000,
@@ -99,7 +99,7 @@ export const doctors: Doctor[] = [
     email: "c.mutua@aku.edu",
     rating: 4.7,
     reviewCount: 156,
-    image: "/assets/img/health/staff-8.webp",
+    image: "/assets/img/health/charles.jpg",
     status: "offline",
     languages: ["English", "Swahili", "Kamba"],
     consultationFee: 6000,
@@ -120,7 +120,7 @@ export const doctors: Doctor[] = [
     email: "a.hassan@mpshah.co.ke",
     rating: 4.5,
     reviewCount: 74,
-    image: "/assets/img/health/staff-11.webp",
+    image: "/assets/img/health/amina.jpg",
     status: "available",
     languages: ["English", "Swahili", "Somali"],
     consultationFee: 3500,
@@ -141,7 +141,7 @@ export const doctors: Doctor[] = [
     email: "d.wainaina@texascancer.co.ke",
     rating: 4.9,
     reviewCount: 194,
-    image: "/assets/img/health/staff-14.webp",
+    image: "/assets/img/health/wainaina.jpg",
     status: "available",
     languages: ["English", "Swahili"],
     consultationFee: 5500,
@@ -162,7 +162,7 @@ export const doctors: Doctor[] = [
     email: "r.achieng@akuh.co.ke",
     rating: 4.6,
     reviewCount: 63,
-    image: "/assets/img/health/staff-3.webp",
+    image: "/assets/img/health/rose.jpg",
     status: "available",
     languages: ["English", "Swahili", "Luo"],
     consultationFee: 3000,
@@ -183,7 +183,7 @@ export const doctors: Doctor[] = [
     email: "p.kinyua@maternity.co.ke",
     rating: 4.8,
     reviewCount: 142,
-    image: "/assets/img/health/staff-5.webp",
+    image: "/assets/img/health/kinyua.jpg",
     status: "available",
     languages: ["English", "Swahili", "Kikuyu"],
     consultationFee: 4500,
@@ -204,7 +204,7 @@ export const doctors: Doctor[] = [
     email: "l.chepkorir@lions.co.ke",
     rating: 4.7,
     reviewCount: 91,
-    image: "/assets/img/health/staff-7.webp",
+    image: "/assets/img/health/chepkorir.jpg",
     status: "available",
     languages: ["English", "Swahili", "Kalenjin"],
     consultationFee: 4000,
@@ -225,7 +225,7 @@ export const doctors: Doctor[] = [
     email: "j.mwaura@karenhospital.co.ke",
     rating: 4.8,
     reviewCount: 118,
-    image: "/assets/img/health/staff-9.webp",
+    image: "/assets/img/health/mwaura.jpg",
     status: "busy",
     languages: ["English", "Swahili"],
     consultationFee: 5500,
@@ -239,7 +239,7 @@ export const doctorsBySpecialty = doctors.reduce<Record<string, Doctor[]>>(
     acc[doctor.specialty].push(doctor);
     return acc;
   },
-  {}
+  {},
 );
 
 export const doctorsByLocation = doctors.reduce<Record<string, Doctor[]>>(
@@ -248,9 +248,11 @@ export const doctorsByLocation = doctors.reduce<Record<string, Doctor[]>>(
     acc[doctor.location].push(doctor);
     return acc;
   },
-  {}
+  {},
 );
 
-export const featuredDoctors = doctors.filter((d) => d.rating >= 4.8 && d.status === "available");
+export const featuredDoctors = doctors.filter(
+  (d) => d.rating >= 4.8 && d.status === "available",
+);
 
 export default doctors;
