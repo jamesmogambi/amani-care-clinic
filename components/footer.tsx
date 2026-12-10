@@ -9,11 +9,18 @@ export default function Footer() {
             <div className="col-lg-5">
               <div className="brand-section">
                 <Link href="/" className="logo d-flex align-items-center mb-4">
-                  <img src="/assets/img/logos/logo.svg" alt="Clinic" className="logo-img" width="237" height="88" />
+                  <img
+                    src="/assets/img/logos/logo.svg"
+                    alt="Clinic"
+                    className="logo-img"
+                    width="237"
+                    height="88"
+                  />
                 </Link>
                 <p className="brand-description">
-                  Amani Care is a leading healthcare provider committed to delivering exceptional medical services
-                  with compassion and excellence. Your health is our priority.
+                  Amani Care is a leading healthcare provider committed to
+                  delivering exceptional medical services with compassion and
+                  excellence. Your health is our priority.
                 </p>
                 <div className="contact-info mt-5">
                   <div className="contact-item">
@@ -94,7 +101,10 @@ export default function Footer() {
               <div className="row align-items-center">
                 <div className="col-lg-6">
                   <div className="copyright">
-                    <p>© <span className="sitename">Amani Care</span>. All rights reserved.</p>
+                    <p>
+                      © <span className="sitename">Amani Care</span>. All rights
+                      reserved.
+                    </p>
                   </div>
                 </div>
                 <div className="col-lg-6">
@@ -104,10 +114,11 @@ export default function Footer() {
                     <Link href="/terms">Cookie Policy</Link>
                     <div className="credits">
                       Designed by{" "}
-                      <a href="https://bootstrapmade.com/">BootstrapMade</a>. Distributed by{" "}
-                      <a href="https://themewagon.com" target="_blank" rel="noopener noreferrer">
+                      <a href="https://bootstrapmade.com/">BootstrapMade</a>.
+                      {/* Distributed by{" "} */}
+                      {/* <a href="https://themewagon.com" target="_blank" rel="noopener noreferrer">
                         ThemeWagon
-                      </a>
+                      </a> */}
                     </div>
                   </div>
                 </div>
