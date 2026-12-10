@@ -17,6 +17,13 @@ const fadeLeft = {
   transition: { duration: 0.65 },
 };
 
+const fadeRight = {
+  initial: { opacity: 0, x: -24 },
+  whileInView: { opacity: 1, x: 0 },
+  viewport: { once: true, amount: 0.12 },
+  transition: { duration: 0.65 },
+};
+
 const staggerParent = {
   whileInView: { opacity: 1 },
   viewport: { once: true, amount: 0.12 },
@@ -153,6 +160,43 @@ export default function CtaSection() {
                   50+ board-certified specialists across 10+ disciplines, united
                   by a commitment to exceptional patient outcomes.
                 </motion.p>
+              </motion.div>
+            </motion.div>
+          </motion.div>
+        </motion.div>
+
+        <motion.div className="contact-block">
+          <motion.div className="row">
+            <motion.div
+              className="col-lg-8"
+              initial={fadeUp.initial}
+              whileInView={fadeUp.whileInView}
+              viewport={fadeUp.viewport}
+              transition={{ ...fadeUp.transition, delay: 0.5 }}
+            >
+              <motion.div className="contact-content">
+                <motion.h2>Need Immediate Medical Assistance?</motion.h2>
+                <motion.p>
+                  Our emergency response team is available around the clock to
+                  provide immediate medical support when you need it most.
+                </motion.p>
+              </motion.div>
+            </motion.div>
+            <motion.div
+              className="col-lg-4"
+              initial={fadeRight.initial}
+              whileInView={fadeRight.whileInView}
+              viewport={fadeRight.viewport}
+              transition={{ ...fadeRight.transition, delay: 0.6 }}
+            >
+              <motion.div className="contact-actions">
+                <a href="tel:+254701694004" className="emergency-call">
+                  <i className="bi bi-telephone"></i>
+                  <span>+254 701 694 004</span>
+                </a>
+                <Link href="/contact" className="contact-link">
+                  Find Location
+                </Link>
               </motion.div>
             </motion.div>
           </motion.div>
