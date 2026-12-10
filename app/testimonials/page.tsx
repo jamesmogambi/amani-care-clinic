@@ -12,10 +12,9 @@ export default function Testimonials() {
               <div className="col-lg-8">
                 <h1 className="heading-title">Testimonials</h1>
                 <p className="mb-0">
-                  Odio et unde deleniti. Deserunt numquam exercitationem. Officiis quo
-                  odio sint voluptas consequatur ut a odio voluptatem. Sit dolorum
-                  debitis veritatis natus dolores. Quasi ratione sint. Sit quaerat
-                  ipsum dolorem.
+                  Hear from our patients about their experiences at Amani Clinic. Real
+                  stories from real people who have trusted us with their health and
+                  wellbeing.
                 </p>
               </div>
             </div>
