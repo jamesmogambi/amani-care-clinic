@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "motion/react";
+import { Counter } from "@/components/sections/counter";
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
@@ -98,14 +99,7 @@ export default function AboutSection() {
                   viewport={staggerChild.viewport}
                   transition={staggerChild.transition}
                 >
-                  <div
-                    className="stat-number purecounter"
-                    data-purecounter-start="0"
-                    data-purecounter-end="15000"
-                    data-purecounter-duration="1"
-                  >
-                    0
-                  </div>
+                  <Counter end={15000} duration={1} suffix="" className="stat-number" />
                   <div className="stat-label">Patients Served</div>
                 </motion.div>
                 <motion.div
@@ -115,14 +109,7 @@ export default function AboutSection() {
                   viewport={staggerChild.viewport}
                   transition={{ ...staggerChild.transition, delay: 0.12 }}
                 >
-                  <div
-                    className="stat-number purecounter"
-                    data-purecounter-start="0"
-                    data-purecounter-end="25"
-                    data-purecounter-duration="1"
-                  >
-                    0
-                  </div>
+                  <Counter end={25} duration={1} suffix="" className="stat-number" />
                   <div className="stat-label">Years of Excellence</div>
                 </motion.div>
                 <motion.div
@@ -132,14 +119,7 @@ export default function AboutSection() {
                   viewport={staggerChild.viewport}
                   transition={{ ...staggerChild.transition, delay: 0.24 }}
                 >
-                  <div
-                    className="stat-number purecounter"
-                    data-purecounter-start="0"
-                    data-purecounter-end="50"
-                    data-purecounter-duration="1"
-                  >
-                    0
-                  </div>
+                  <Counter end={50} duration={1} suffix="" className="stat-number" />
                   <div className="stat-label">Medical Specialists</div>
                 </motion.div>
               </motion.div>

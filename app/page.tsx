@@ -6,7 +6,6 @@ import DepartmentsSection from "@/components/sections/departments";
 import ServicesSection from "@/components/sections/services";
 import DoctorsSection from "@/components/sections/doctors";
 import CtaSection from "@/components/sections/cta";
-import ContactBlockSection from "@/components/sections/contact-block";
 
 export default function Home() {
   return (
@@ -17,7 +16,6 @@ export default function Home() {
       <ServicesSection />
       <DoctorsSection />
       <CtaSection />
-      <ContactBlockSection />
     </main>
   );
 }

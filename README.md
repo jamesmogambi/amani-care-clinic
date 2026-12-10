@@ -1,36 +1,108 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Clinic Web
+
+A modern healthcare clinic website built with [Next.js](https://nextjs.org) (App Router), React, Tailwind CSS, and [Motion](https://motion.dev) (formerly Framer Motion) for animations.
+
+## Overview
+
+Clinic Web is a responsive, production-ready template for healthcare providers. It ships with a full set of marketing and informational pages including services, departments, doctors, testimonials, FAQ, gallery, contact, and legal pages.
+
+## Tech Stack
+
+- **Framework:** Next.js 16 (App Router, Turbopack)
+- **UI:** React 19, Tailwind CSS 4
+- **Animations:** Motion (formerly Framer Motion)
+- **Language:** TypeScript
+- **Linting:** ESLint (Next.js config)
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+
+- Node.js 20+
+- npm, yarn, pnpm, or bun
+
+### Installation
+
+```bash
+cd amani-care
+npm install
+```
+
+### Development
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser. The app auto-updates as you edit files.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Production Build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+### Lint
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run lint
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+amani-care/
+├── app/                 # Next.js App Router pages and layout
+│   ├── page.tsx         # Home
+│   ├── about/
+│   ├── appointment/
+│   ├── contact/
+│   ├── department-details/
+│   ├── departments/
+│   ├── doctors/
+│   ├── faq/
+│   ├── gallery/
+│   ├── privacy/
+│   ├── service-details/
+│   ├── services/
+│   ├── terms/
+│   └── testimonials/
+├── components/          # Reusable UI components and sections
+├── public/              # Static assets (images, vendor CSS/JS)
+└── ...
+```
 
-## Deploy on Vercel
+## Pages
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| Route | Description |
+| --- | --- |
+| `/` | Home |
+| `/about` | About the clinic |
+| `/services` | Services listing |
+| `/service-details` | Service detail |
+| `/departments` | Departments listing |
+| `/department-details` | Department detail |
+| `/doctors` | Doctors listing |
+| `/doctors/[id]` | Doctor profile |
+| `/appointment` | Appointment booking |
+| `/testimonials` | Patient testimonials |
+| `/faq` | Frequently asked questions |
+| `/gallery` | Photo gallery |
+| `/contact` | Contact page |
+| `/privacy` | Privacy policy |
+| `/terms` | Terms of service |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Screenshots
+
+### Services Page
+
+![Services page screenshot](/img/screenshots/services-page-screenshot.png)
+
+## Deployment
+
+The easiest way to deploy is via the [Vercel Platform](https://vercel.com/new). See the [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## License
+
+Private project. All rights reserved.

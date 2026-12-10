@@ -34,22 +34,40 @@ export default function ContactBlockSection() {
       viewport={fadeUp.viewport}
       transition={fadeUp.transition}
     >
-      <motion.div className="container" initial={fadeUp.initial} whileInView={fadeUp.whileInView} viewport={fadeUp.viewport} transition={{ ...fadeUp.transition, delay: 0.1 }}>
+      <motion.div
+        className="container"
+        initial={fadeUp.initial}
+        whileInView={fadeUp.whileInView}
+        viewport={fadeUp.viewport}
+        transition={{ ...fadeUp.transition, delay: 0.1 }}
+      >
         <motion.div className="row">
-          <motion.div className="col-lg-8" initial={fadeLeft.initial} whileInView={fadeLeft.whileInView} viewport={fadeLeft.viewport} transition={{ ...fadeLeft.transition, delay: 0.2 }}>
+          <motion.div
+            className="col-lg-8"
+            initial={fadeLeft.initial}
+            whileInView={fadeLeft.whileInView}
+            viewport={fadeLeft.viewport}
+            transition={{ ...fadeLeft.transition, delay: 0.2 }}
+          >
             <motion.div className="contact-content">
               <motion.h2>Need Immediate Medical Assistance?</motion.h2>
               <motion.p>
-                Our emergency response team is available around the clock to provide immediate medical support when
-                you need it most.
+                Our emergency response team is available around the clock to
+                provide immediate medical support when you need it most.
               </motion.p>
             </motion.div>
           </motion.div>
-          <motion.div className="col-lg-4" initial={fadeRight.initial} whileInView={fadeRight.whileInView} viewport={fadeRight.viewport} transition={{ ...fadeRight.transition, delay: 0.3 }}>
+          <motion.div
+            className="col-lg-4"
+            initial={fadeRight.initial}
+            whileInView={fadeRight.whileInView}
+            viewport={fadeRight.viewport}
+            transition={{ ...fadeRight.transition, delay: 0.3 }}
+          >
             <motion.div className="contact-actions">
               <a href="tel:5551234567" className="emergency-call">
                 <i className="bi bi-telephone"></i>
-                <span>(555) 123-4567</span>
+                <span>+254 701 694 004</span>
               </a>
               <Link href="/contact" className="contact-link">
                 Find Location

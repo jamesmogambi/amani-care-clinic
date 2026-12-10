@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { motion } from "motion/react";
+import { doctors } from "@/data/doctors";
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
@@ -23,98 +24,17 @@ const staggerChild = {
   transition: { duration: 0.45 },
 };
 
-const doctors = [
-  {
-    delay: 0.1,
-    avatar: "/assets/img/health/staff-2.webp",
-    name: "Dr. Amanda Foster",
-    specialty: "Cardiology Specialist",
-    status: "available",
-    experience: "14 years experience",
-    stars: 5,
-    reviewCount: "127 reviews",
-    ratingScore: "4.9",
-    action1: "View Details",
-    action2: "Book Now",
-  },
-  {
-    delay: 0.2,
-    avatar: "/assets/img/health/staff-6.webp",
-    name: "Dr. Marcus Johnson",
-    specialty: "Neurology Expert",
-    status: "busy",
-    experience: "16 years experience",
-    stars: 4.5,
-    reviewCount: "89 reviews",
-    ratingScore: "4.8",
-    action1: "View Details",
-    action2: "Schedule",
-  },
-  {
-    delay: 0.3,
-    avatar: "/assets/img/health/staff-4.webp",
-    name: "Dr. Rachel Williams",
-    specialty: "Pediatrics Care",
-    status: "available",
-    experience: "11 years experience",
-    stars: 5,
-    reviewCount: "203 reviews",
-    ratingScore: "5.0",
-    action1: "View Details",
-    action2: "Book Now",
-  },
-  {
-    delay: 0.4,
-    avatar: "/assets/img/health/staff-8.webp",
-    name: "Dr. David Chen",
-    specialty: "Orthopedic Surgery",
-    status: "offline",
-    experience: "22 years experience",
-    stars: 4.5,
-    reviewCount: "156 reviews",
-    ratingScore: "4.7",
-    action1: "View Details",
-    action2: "Schedule",
-  },
-  {
-    delay: 0.5,
-    avatar: "/assets/img/health/staff-11.webp",
-    name: "Dr. Victoria Torres",
-    specialty: "Dermatology Care",
-    status: "available",
-    experience: "9 years experience",
-    stars: 4,
-    reviewCount: "74 reviews",
-    ratingScore: "4.5",
-    action1: "View Details",
-    action2: "Book Now",
-  },
-  {
-    delay: 0.6,
-    avatar: "/assets/img/health/staff-14.webp",
-    name: "Dr. Benjamin Lee",
-    specialty: "Oncology Treatment",
-    status: "available",
-    experience: "19 years experience",
-    stars: 5,
-    reviewCount: "194 reviews",
-    ratingScore: "4.9",
-    action1: "View Details",
-    action2: "Schedule",
-  },
-];
-
 const stars = (count: number) => {
   const full = Math.floor(count);
   const half = count % 1 >= 0.5;
   return (
     <>
-      {Array.from({ length: full }, () => (
-        <i key="full" className="bi bi-star-fill"></i>
+      {Array.from({ length: full }, (_, i) => (
+        <i key={`full-${i}`} className="bi bi-star-fill"></i>
       ))}
-      {half && <i className="bi bi-star-half"></i>}
-      {Array.from({ length: 5 - full - (half ? 1 : 0) }, () => (
-        <i key="empty" className="bi bi-star"></i>
+      {half && <i key="half" className="bi bi-star-half"></i>}
+      {Array.from({ length: 5 - full - (half ? 1 : 0) }, (_, i) => (
+        <i key={`empty-${i}`} className="bi bi-star"></i>
       ))}
     </>
   );
@@ -138,7 +58,7 @@ export default function DoctorsSection() {
         transition={{ ...fadeUp.transition, delay: 0.1 }}
       >
         <motion.h2>Find A Doctor</motion.h2>
-        <motion.p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</motion.p>
+        <motion.p>Meet our team of board-certified medical professionals dedicated to providing expert care across all specialties.</motion.p>
       </motion.div>
 
       <motion.div
@@ -200,37 +120,41 @@ export default function DoctorsSection() {
           viewport={staggerParent.viewport}
           transition={staggerParent.transition}
         >
-          {doctors.map((doctor, idx) => (
+          {doctors
+            .slice(0, 6)
+            .map((doctor, idx) => (
             <motion.div
-              key={doctor.name}
+              key={doctor.id}
               className="doctor-profile"
               initial={staggerChild.initial}
               whileInView={staggerChild.whileInView}
               viewport={staggerChild.viewport}
-              transition={{ ...staggerChild.transition, delay: doctor.delay }}
+              transition={{ ...staggerChild.transition, delay: (idx * 0.1) + 0.1 }}
             >
               <div className="profile-header">
                 <div className="doctor-avatar">
-                  <img src={doctor.avatar} alt={doctor.name} className="img-fluid" />
+                  <img src={doctor.image} alt={doctor.name} className="img-fluid" />
                   <div className={`status-indicator ${doctor.status}`}></div>
                 </div>
                 <div className="doctor-details">
                   <h4>{doctor.name}</h4>
-                  <span className="specialty-tag">{doctor.specialty}</span>
+                  <span className="specialty-tag">{doctor.subSpecialty}</span>
                   <div className="experience-info">
                     <i className="bi bi-award"></i>
-                    <span>{doctor.experience}</span>
+                    <span>{doctor.experience} years experience</span>
                   </div>
                 </div>
               </div>
               <div className="rating-section">
-                <div className="stars">{stars(doctor.stars)}</div>
-                <span className="rating-score">{doctor.ratingScore}</span>
-                <span className="review-count">({doctor.reviewCount})</span>
+                <div className="stars">{stars(doctor.rating)}</div>
+                <span className="rating-score">{doctor.rating}</span>
+                <span className="review-count">({doctor.reviewCount} reviews)</span>
               </div>
               <div className="action-buttons">
-                <a href="#!" className="btn-secondary">{doctor.action1}</a>
-                <a href="/appointment" className="btn-primary">{doctor.action2}</a>
+                <Link href={`/doctors/${doctor.id}`} className="btn-secondary">View Details</Link>
+                <Link href="/appointment" className="btn-primary">
+                  {doctor.status === "available" ? "Book Now" : "Schedule"}
+                </Link>
               </div>
             </motion.div>
           ))}

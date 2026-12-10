@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "motion/react";
+import Link from "next/link";
 
 const fadeUp = {
   initial: { opacity: 0, y: 24 },
@@ -61,7 +62,10 @@ export default function ServicesSection() {
         transition={{ ...fadeUp.transition, delay: 0.1 }}
       >
         <motion.h2>Featured Services</motion.h2>
-        <motion.p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</motion.p>
+        <motion.p>
+          Exceptional healthcare combining cutting-edge medical technology with
+          personalized patient care.
+        </motion.p>
       </motion.div>
 
       <motion.div
@@ -72,11 +76,17 @@ export default function ServicesSection() {
         transition={{ ...fadeUp.transition, delay: 0.1 }}
       >
         <motion.div className="row g-0">
-          <motion.div className="col-lg-8" initial={fadeRight.initial} whileInView={fadeRight.whileInView} viewport={fadeRight.viewport} transition={{ ...fadeRight.transition, delay: 0.2 }}>
+          <motion.div
+            className="col-lg-8"
+            initial={fadeRight.initial}
+            whileInView={fadeRight.whileInView}
+            viewport={fadeRight.viewport}
+            transition={{ ...fadeRight.transition, delay: 0.2 }}
+          >
             <motion.div className="featured-service-main">
               <div className="service-image-wrapper">
                 <img
-                  src="/assets/img/health/consultation-4.webp"
+                  src="/assets/img/health/consultation-4.jpg"
                   alt="Premier Healthcare Services"
                   className="img-fluid"
                   loading="lazy"
@@ -91,16 +101,24 @@ export default function ServicesSection() {
               <motion.div className="service-details">
                 <motion.h2>Comprehensive Healthcare Excellence</motion.h2>
                 <motion.p>
-                  Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Vestibulum ante ipsum primis in
-                  faucibus orci luctus et ultrices posuere cubilia curae donec velit neque.
+                  We provide comprehensive medical services designed to meet all
+                  your healthcare needs, from preventive care to advanced
+                  treatments, delivered by experienced specialists in
+                  state-of-the-art facilities.
                 </motion.p>
-                <a href="#!" className="main-cta">
+                <Link href="/services" className="main-cta">
                   Explore Our Services
-                </a>
+                </Link>
               </motion.div>
             </motion.div>
           </motion.div>
-          <motion.div className="col-lg-4" initial={fadeLeft.initial} whileInView={fadeLeft.whileInView} viewport={fadeLeft.viewport} transition={{ ...fadeLeft.transition, delay: 0.3 }}>
+          <motion.div
+            className="col-lg-4"
+            initial={fadeLeft.initial}
+            whileInView={fadeLeft.whileInView}
+            viewport={fadeLeft.viewport}
+            transition={{ ...fadeLeft.transition, delay: 0.3 }}
+          >
             <motion.div
               className="services-sidebar"
               whileInView={staggerParent.whileInView}
@@ -114,10 +132,16 @@ export default function ServicesSection() {
                 viewport={staggerChild.viewport}
                 transition={staggerChild.transition}
               >
-                <motion.div className="service-icon-wrapper"><i className="bi bi-capsule"></i></motion.div>
+                <motion.div className="service-icon-wrapper">
+                  <i className="bi bi-capsule"></i>
+                </motion.div>
                 <motion.div className="service-info">
                   <motion.h4>Dermatology Clinic</motion.h4>
-                  <motion.p>Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas.</motion.p>
+                  <motion.p>
+                    Specialized skin care treatments for all ages, including
+                    medical dermatology, cosmetic procedures, and skin cancer
+                    screening.
+                  </motion.p>
                   <a href="#!" className="service-link">
                     Learn More
                   </a>
@@ -130,12 +154,15 @@ export default function ServicesSection() {
                 viewport={staggerChild.viewport}
                 transition={{ ...staggerChild.transition, delay: 0.12 }}
               >
-                <motion.div className="service-icon-wrapper"><i className="bi bi-bandaid"></i></motion.div>
+                <motion.div className="service-icon-wrapper">
+                  <i className="bi bi-bandaid"></i>
+                </motion.div>
                 <motion.div className="service-info">
                   <motion.h4>Surgery Center</motion.h4>
                   <motion.p>
-                    Donec rutrum congue leo eget malesuada curabitur arcu erat accumsan id imperdiet et porttitor at
-                    sem.
+                    Advanced surgical procedures performed by board-certified
+                    surgeons in our modern operating rooms with the latest
+                    technology.
                   </motion.p>
                   <a href="#!" className="service-link">
                     Learn More
@@ -149,12 +176,14 @@ export default function ServicesSection() {
                 viewport={staggerChild.viewport}
                 transition={{ ...staggerChild.transition, delay: 0.24 }}
               >
-                <motion.div className="service-icon-wrapper"><i className="bi bi-activity"></i></motion.div>
+                <motion.div className="service-icon-wrapper">
+                  <i className="bi bi-activity"></i>
+                </motion.div>
                 <motion.div className="service-info">
                   <motion.h4>Diagnostics Lab</motion.h4>
                   <motion.p>
-                    Vestibulum ac diam sit amet quam vehicula elementum sed sit amet dui cras ultricies ligula sed
-                    magna.
+                    Accurate diagnostic testing and imaging services with fast
+                    results to support your treatment decisions.
                   </motion.p>
                   <a href="#!" className="service-link">
                     Learn More
@@ -172,22 +201,51 @@ export default function ServicesSection() {
           viewport={fadeUp.viewport}
           transition={{ ...fadeUp.transition, delay: 0.3 }}
         >
-          <motion.div className="row align-items-center" whileInView={staggerParent.whileInView} viewport={staggerParent.viewport} transition={staggerParent.transition}>
+          <motion.div
+            className="row align-items-center"
+            whileInView={staggerParent.whileInView}
+            viewport={staggerParent.viewport}
+            transition={staggerParent.transition}
+          >
             <motion.div className="col-lg-3 col-md-6">
-              <motion.div className="specialty-card" initial={zoomIn.initial} whileInView={zoomIn.whileInView} viewport={zoomIn.viewport} transition={zoomIn.transition}>
+              <motion.div
+                className="specialty-card"
+                initial={zoomIn.initial}
+                whileInView={zoomIn.whileInView}
+                viewport={zoomIn.viewport}
+                transition={zoomIn.transition}
+              >
                 <motion.div className="specialty-image">
-                  <img src="/assets/img/health/maternal-2.webp" alt="Maternal Care" className="img-fluid" loading="lazy" />
+                  <img
+                    src="/assets/img/health/maternal-2.jpg"
+                    alt="Maternal Care"
+                    className="img-fluid"
+                    loading="lazy"
+                  />
                 </motion.div>
                 <motion.div className="specialty-content">
                   <motion.h5>Maternal Care</motion.h5>
-                  <motion.span>Expert pregnancy &amp; delivery support</motion.span>
+                  <motion.span>
+                    Expert pregnancy &amp; delivery support
+                  </motion.span>
                 </motion.div>
               </motion.div>
             </motion.div>
             <motion.div className="col-lg-3 col-md-6">
-              <motion.div className="specialty-card" initial={zoomIn.initial} whileInView={zoomIn.whileInView} viewport={zoomIn.viewport} transition={zoomIn.transition}>
+              <motion.div
+                className="specialty-card"
+                initial={zoomIn.initial}
+                whileInView={zoomIn.whileInView}
+                viewport={zoomIn.viewport}
+                transition={zoomIn.transition}
+              >
                 <motion.div className="specialty-image">
-                  <img src="/assets/img/health/vaccination-3.webp" alt="Vaccination" className="img-fluid" loading="lazy" />
+                  <img
+                    src="/assets/img/health/vaccination-3.jpg"
+                    alt="Vaccination"
+                    className="img-fluid"
+                    loading="lazy"
+                  />
                 </motion.div>
                 <motion.div className="specialty-content">
                   <motion.h5>Vaccination</motion.h5>
@@ -196,9 +254,20 @@ export default function ServicesSection() {
               </motion.div>
             </motion.div>
             <motion.div className="col-lg-3 col-md-6">
-              <motion.div className="specialty-card" initial={zoomIn.initial} whileInView={zoomIn.whileInView} viewport={zoomIn.viewport} transition={zoomIn.transition}>
+              <motion.div
+                className="specialty-card"
+                initial={zoomIn.initial}
+                whileInView={zoomIn.whileInView}
+                viewport={zoomIn.viewport}
+                transition={zoomIn.transition}
+              >
                 <motion.div className="specialty-image">
-                  <img src="/assets/img/health/emergency-1.webp" alt="Emergency Care" className="img-fluid" loading="lazy" />
+                  <img
+                    src="/assets/img/health/emergency-1.jpg"
+                    alt="Emergency Care"
+                    className="img-fluid"
+                    loading="lazy"
+                  />
                 </motion.div>
                 <motion.div className="specialty-content">
                   <motion.h5>Emergency Care</motion.h5>
@@ -207,9 +276,20 @@ export default function ServicesSection() {
               </motion.div>
             </motion.div>
             <motion.div className="col-lg-3 col-md-6">
-              <motion.div className="specialty-card" initial={zoomIn.initial} whileInView={zoomIn.whileInView} viewport={zoomIn.viewport} transition={zoomIn.transition}>
+              <motion.div
+                className="specialty-card"
+                initial={zoomIn.initial}
+                whileInView={zoomIn.whileInView}
+                viewport={zoomIn.viewport}
+                transition={zoomIn.transition}
+              >
                 <motion.div className="specialty-image">
-                  <img src="/assets/img/health/facilities-6.webp" alt="Advanced Tech" className="img-fluid" loading="lazy" />
+                  <img
+                    src="/assets/img/health/facilities-6.webp"
+                    alt="Advanced Tech"
+                    className="img-fluid"
+                    loading="lazy"
+                  />
                 </motion.div>
                 <motion.div className="specialty-content">
                   <motion.h5>Advanced Technology</motion.h5>

@@ -63,16 +63,19 @@ export default function Header() {
               </li>
               <li className="dropdown">
                 <a href="#">
-                  <span>More Pages</span>{" "}
+                  <span>Others</span>{" "}
                   <i className="bi bi-chevron-down toggle-dropdown"></i>
                 </a>
                 <ul>
-                  <li>
+                  {/* <li>
                     <Link href="/department-details">Department Details</Link>
                   </li>
                   <li>
                     <Link href="/service-details">Service Details</Link>
                   </li>
+                  <li>
+                    <Link href="/appointment">Appointment</Link>
+                  </li> */}
                   <li>
                     <Link href="/appointment">Appointment</Link>
                   </li>
@@ -91,12 +94,12 @@ export default function Header() {
                   <li>
                     <Link href="/privacy">Privacy</Link>
                   </li>
-                  <li>
+                  {/* <li>
                     <Link href="/404">404</Link>
-                  </li>
+                  </li> */}
                 </ul>
               </li>
-              <li className="dropdown">
+              {/* <li className="dropdown">
                 <a href="#">
                   <span>Dropdown</span>{" "}
                   <i className="bi bi-chevron-down toggle-dropdown"></i>
@@ -138,7 +141,7 @@ export default function Header() {
                     <Link href="#">Dropdown 4</Link>
                   </li>
                 </ul>
-              </li>
+              </li> */}
               <li>
                 <Link href="/contact">Contact</Link>
               </li>
