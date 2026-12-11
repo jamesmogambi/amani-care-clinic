@@ -1,5 +1,7 @@
 # Clinic Web
 
+![Home page screenshot](public/assets/img/screenshots/services-page-screenshot.png)
+
 A modern healthcare clinic website built with [Next.js](https://nextjs.org) (App Router), React, Tailwind CSS, and [Motion](https://motion.dev) (formerly Framer Motion) for animations.
 
 ## Overview
@@ -92,12 +94,6 @@ amani-care/
 | `/contact` | Contact page |
 | `/privacy` | Privacy policy |
 | `/terms` | Terms of service |
-
-## Screenshots
-
-### Services Page
-
-![Services page screenshot](/img/screenshots/services-page-screenshot.png)
 
 ## Deployment
 
